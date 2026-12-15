@@ -1,0 +1,74 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: white;
+}
+
+.cabecera {
+    -fx-background-color: #2E7D6B;
+    -fx-padding: 8 16 8 16;
+    -fx-alignment: CENTER_LEFT;
+    -fx-spacing: 16;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.nombre-alumno {
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+}
+
+.subtitulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E7D6B;
+}
+
+.etiqueta {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.error {
+    -fx-text-fill: #333333;
+    -fx-font-weight: bold;
+}
+
+.resumen {
+    -fx-background-color: #EEEEEE;
+    -fx-padding: 8 16 8 16;
+    -fx-spacing: 4;
+}
+
+.boton-principal {
+    -fx-background-color: #2E7D6B;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.boton-destacado {
+    -fx-background-color: #F28C28;
+    -fx-text-fill: #1A1A1A;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.boton-secundario {
+    -fx-background-color: #E0E0E0;
+    -fx-text-fill: #1A1A1A;
+    -fx-font-size: 14px;
+    -fx-cursor: hand;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #F28C28;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #1A1A1A;
+}
